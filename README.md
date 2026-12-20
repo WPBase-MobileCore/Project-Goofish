@@ -103,3 +103,10 @@ Project-Goofish/
    - **一键收藏**：在详情页点击「收藏」，实时同步至底部「收藏」夹。
    - **与卖家对话**：在详情页点击「聊一聊 / 联系卖家」，自动生成商品对话流，输入文本并发送，**模拟卖家将在 1.2 秒后智能秒回**！
    - **系统个性化**：点击底部 CommandBar 的 `...` 展开菜单，可切换深/浅色模式以及更换 6 种 Windows 经典强调色。
+
+## 维护与开发者资料
+
+面向 Windows 10 Mobile 的第三方商品浏览客户端实验。
+
+- [贡献指南](CONTRIBUTING.md)
+- [MobileCore 开放 API 与客户端指南](https://github.com/WindowsPhoneBase/MobileCore-Docs-Public)
