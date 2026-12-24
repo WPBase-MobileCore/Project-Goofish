@@ -1,7 +1,13 @@
 # Project Goofish for Windows 10 Mobile (第三方闲鱼 UWP 客户端)
 
+[![CI](https://github.com/WPBase-MobileCore/Project-Goofish/actions/workflows/ci.yml/badge.svg)](https://github.com/WPBase-MobileCore/Project-Goofish/actions/workflows/ci.yml)
+
 > **致敬经典 Lumia 与 Windows 10 Mobile**：这是一个面向 Windows 10 Mobile / Windows 10 PC (UWP) 平台打造的高还原度第三方闲鱼客户端方案。
 > 专注于核心的**二手浏览、推荐流、搜索、商品详情、收藏夹、以及与卖家的即时通讯 (私聊)**，彻底剥离冗余的支付与金融链路。
+
+当前可构建的 UWP 工程位于 `v2/GoofishMobile/`，版本 2.0.0.9，支持 ARM32、x86、x64，清单最低系统为 Windows 10 `10.0.10586.0`，目标 SDK 为 15063。发行记录见 [GitHub Releases](https://github.com/WPBase-MobileCore/Project-Goofish/releases)。`prototype/` 使用模拟数据，`src/` 是早期源码快照，二者都不应被当作当前应用工程。
+
+> 本项目不是闲鱼官方客户端，下列接口与机制来自第三方研究，不构成官方支持或稳定性承诺。请仅使用获授权的账号与数据。
 
 ---
 
@@ -108,7 +114,15 @@ Project-Goofish/
 
 面向 Windows 10 Mobile 的第三方商品浏览客户端实验。
 
+## 构建与验证
+
+使用带 UWP 工具链和 Windows SDK 15063 的 Visual Studio 打开 `v2/GoofishMobile.sln`。桌面开发选择 Debug/x86；手机发布使用 Release/ARM。GitHub Actions 对 ARM、x86、x64 生成无签名包并检查最低版本与包架构。
+
+仓库没有独立自动化测试项目。涉及登录、搜索、收藏或聊天的改动应使用合成数据或获授权的测试账号手动验证，并在 PR 中记录设备、系统和结果；不要在 CI 中执行下单、支付或其他真实交易。
+
 - [贡献指南](CONTRIBUTING.md)
+- [安全报告](SECURITY.md)
+- [变更日志](CHANGELOG.md)
 - [MobileCore 开放 API 与客户端指南](https://github.com/WPBase-MobileCore/MobileCore-Docs-Public)
 
 ## 许可证
